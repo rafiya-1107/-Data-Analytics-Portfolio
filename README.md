@@ -4,8 +4,8 @@ End-to-end analytics projects that take raw data through **SQL → Excel → Pow
 
 | # | Project | Domain | Dataset | Headline KPIs |
 |---|---------|---------|---------|---------------|
-| 1 | [Adventure Works Sales Analysis](https://github.com/rafiya-1107/Data-Analytics-Portfolio/tree/main/Projects/AdventureWorks-Sales-Analysis) | Retail / Internet Sales | AdventureWorks DW (Star Schema) | $29.36M Sales · $12.08M Profit · 41.15% Margin · 28K Orders |
-| 2 | [Olist E-Commerce Analysis](https://github.com/rafiya-1107/Data-Analytics-Portfolio/tree/main/Projects/Olist-ECommerce-Sales-Analysis) | Brazilian Marketplace | Olist Public Dataset (9 Tables) | $13.6M Sales · 96K Customers · 3,095 Sellers · 4.1 Avg Rating |
+| 1 | [Adventure Works Sales Analysis](https://github.com/rafiya-1107/-Data-Analytics-Portfolio/tree/main/Projects/AdventureWorks-Sales-Analysis) | Retail / Internet Sales | AdventureWorks DW (Star Schema) | $29.36M Sales · $12.08M Profit · 41.15% Margin · 28K Orders |
+| 2 | [Olist E-Commerce Analysis](https://github.com/rafiya-1107/-Data-Analytics-Portfolio/tree/main/Projects/Olist-ECommerce-Sales-Analysis) | Brazilian Marketplace | Olist Public Dataset (9 Tables) | $13.6M Sales · 96K Customers · 3,095 Sellers · 4.1 Avg Rating |
 
 ## 🧰 Tools & skills
 
