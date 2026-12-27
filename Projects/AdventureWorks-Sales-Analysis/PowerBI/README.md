@@ -2,7 +2,7 @@
 
 **File:** `adventure_works_dashboard.pbix` (~32 MB, tracked with Git LFS)
 
-![Power BI dashboard](https://github.com/surajrc4/Data-Analytics-Portfolio/blob/main/Projects/AdventureWorks-Sales-Analysis/PowerBI/AdventureWorks-PowerBI-Dashboard.png)
+![Power BI dashboard](https://github.com/rafiya-1107/-Data-Analytics-Portfolio/blob/main/Projects/AdventureWorks-Sales-Analysis/PowerBI/AdventureWorks-PowerBI-Dashboard.png)
 
 ## Requirements
 
