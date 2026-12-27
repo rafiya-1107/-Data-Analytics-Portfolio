@@ -4,7 +4,7 @@ Analysis of Adventure Works internet sales: revenue, profit, products, customers
 
 <summary>Power BI Dashboard</summary>
 
-![Power BI Dashboard](https://github.com/surajrc4/Data-Analytics-Portfolio/blob/main/Projects/AdventureWorks-Sales-Analysis/Images/AdventureWorks-PowerBI-Dashboard.png)
+![Power BI Dashboard](https://github.com/rafiya-1107/Data-Analytics-Portfolio/blob/main/Projects/AdventureWorks-Sales-Analysis/Images/AdventureWorks-PowerBI-Dashboard.png)
 
 ## 🎯 Business questions
 
@@ -67,15 +67,15 @@ SELECT * FROM Fact_Sales_New;
 
 | Tool | File | Preview |
 |---|---|---|
-| Excel | [Download Excel Dashboard File](https://github.com/surajrc4/Data-Analytics-Portfolio/raw/refs/heads/main/Projects/AdventureWorks-Sales-Analysis/Excel/AdventureWorks-Sales-Analysis.xlsx?download=) | [Preview Excel Dashboard](https://github.com/surajrc4/Data-Analytics-Portfolio/blob/main/Projects/AdventureWorks-Sales-Analysis/Images/AdventureWorks-Excel-Dashboard.png) |
-| Power BI | [Download Power BI Dashboard File](https://github.com/surajrc4/Data-Analytics-Portfolio/raw/refs/heads/main/Projects/AdventureWorks-Sales-Analysis/PowerBI/AdventureWorks-Sales-Analysis.pbix?download=) | [Preview Power BI Dashboard](https://github.com/surajrc4/Data-Analytics-Portfolio/blob/main/Projects/AdventureWorks-Sales-Analysis/Images/AdventureWorks-PowerBI-Dashboard.png) |
-| Tableau | [Download Tableau Dashboard File](https://github.com/surajrc4/Data-Analytics-Portfolio/raw/refs/heads/main/Projects/AdventureWorks-Sales-Analysis/Tableau/AdventureWorks-Sales-Analysis.twbx?download=) | [Preview Tableau Dashboard](https://github.com/surajrc4/Data-Analytics-Portfolio/blob/main/Projects/AdventureWorks-Sales-Analysis/Images/AdventureWorks-Tableau-Dashboard.png) |
+| Excel | [Download Excel Dashboard File](https://github.com/rafiya-1107/-Data-Analytics-Portfolio/raw/refs/heads/main/Projects/AdventureWorks-Sales-Analysis/Excel/AdventureWorks-Sales-Analysis.xlsx?download=) | [Preview Excel Dashboard](https://github.com/rafiya-1107/-Data-Analytics-Portfolio/blob/main/Projects/AdventureWorks-Sales-Analysis/Images/AdventureWorks-Excel-Dashboard.png) |
+| Power BI | [Download Power BI Dashboard File](https://github.com/rafiya-1107/-Data-Analytics-Portfolio/raw/refs/heads/main/Projects/AdventureWorks-Sales-Analysis/PowerBI/AdventureWorks-Sales-Analysis.pbix?download=) | [Preview Power BI Dashboard](https://github.com/rafiya-1107/-Data-Analytics-Portfolio/blob/main/Projects/AdventureWorks-Sales-Analysis/Images/AdventureWorks-PowerBI-Dashboard.png) |
+| Tableau | [Download Tableau Dashboard File](https://github.com/rafiya-1107/-Data-Analytics-Portfolio/raw/refs/heads/main/Projects/AdventureWorks-Sales-Analysis/Tableau/AdventureWorks-Sales-Analysis.twbx?download=) | [Preview Tableau Dashboard](https://github.com/rafiya-1107/-Data-Analytics-Portfolio/blob/main/Projects/AdventureWorks-Sales-Analysis/Images/AdventureWorks-Tableau-Dashboard.png) |
 
 Interactive filters: Year, Month, Quarter, Product Category, Region.
 
 <summary>Excel Dashboard</summary>
 
-![Excel](https://github.com/surajrc4/Data-Analytics-Portfolio/blob/main/Projects/AdventureWorks-Sales-Analysis/Images/AdventureWorks-Excel-Dashboard.png)
+![Excel](https://github.com/rafiya-1107/-Data-Analytics-Portfolio/blob/main/Projects/AdventureWorks-Sales-Analysis/Images/AdventureWorks-Excel-Dashboard.png)
 </details>
 
 <summary>Tableau Dashboard</summary>
