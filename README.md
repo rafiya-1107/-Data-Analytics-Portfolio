@@ -17,10 +17,10 @@ End-to-end analytics projects that take raw data through **SQL → Excel → Pow
 ## 🖼️ Dashboard previews
 
 ### Adventure Works – Power BI
-![Adventure Works Power BI](https://github.com/rafiya-1107/Data-Analytics-Portfolio/blob/main/Projects/AdventureWorks-Sales-Analysis/Images/AdventureWorks-PowerBI-Dashboard.png)
+![Adventure Works Power BI](https://github.com/rafiya-1107/-Data-Analytics-Portfolio/blob/main/Projects/AdventureWorks-Sales-Analysis/PowerBI/AdventureWorks-PowerBI-Dashboard.png)
 
 ### Olist – Power BI
-![Olist Power BI](https://github.com/rafiya-1107/Data-Analytics-Portfolio/blob/main/Projects/Olist-ECommerce-Sales-Analysis/Images/Olist-Ecommerce-PowerBI-Dashboard.png)
+![Olist Power BI](https://github.com/rafiya-1107/-Data-Analytics-Portfolio/blob/main/Projects/Olist-ECommerce-Sales-Analysis/PowerBI/Olist-Ecommerce-PowerBI-Dashboard.png)
 
 ## 📁 Repository structure
 
