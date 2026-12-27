@@ -4,7 +4,7 @@ Analysis of the Brazilian Olist marketplace covering sales, customers, sellers, 
 
 <summary>Power BI Dashboard</summary>
 
-![Power BI Dashboard](https://github.com/surajrc4/Data-Analytics-Portfolio/blob/main/Projects/Olist-ECommerce-Sales-Analysis/Images/Olist-Ecommerce-PowerBI-Dashboard.png)
+![Power BI Dashboard](https://github.com/rafiya-1107/-Data-Analytics-Portfolio/blob/main/Projects/Olist-ECommerce-Sales-Analysis/Images/Olist-Ecommerce-PowerBI-Dashboard.png)
 
 ## 🎯 Business questions
 
@@ -58,20 +58,20 @@ MySQL script with 6 KPI queries and 5 chart queries (joins, `DATEDIFF`, `CASE`, 
 
 | Tool | File | Preview |
 |---|---|---|
-| Excel | [Download Excel Dashboard File](https://github.com/surajrc4/Data-Analytics-Portfolio/raw/refs/heads/main/Projects/Olist-ECommerce-Sales-Analysis/Excel/Olist-ECommerce-Sales-Analysis.xlsx?download=) | [Preview Excel Dashboard](https://github.com/surajrc4/Data-Analytics-Portfolio/blob/main/Projects/Olist-ECommerce-Sales-Analysis/Images/Olist-Ecommerce-Excel-Dashboard.png) |
-| Power BI | [Download Power BI Dashboard File](https://github.com/surajrc4/Data-Analytics-Portfolio/raw/refs/heads/main/Projects/Olist-ECommerce-Sales-Analysis/PowerBI/Olist-ECommerce-Sales-Analysis.pbix?download=) | [Preview Power BI Dashboard](https://github.com/surajrc4/Data-Analytics-Portfolio/blob/main/Projects/Olist-ECommerce-Sales-Analysis/Images/Olist-Ecommerce-PowerBI-Dashboard.png) |
-| Tableau | [Download Tableau Dashboard File](https://github.com/surajrc4/Data-Analytics-Portfolio/raw/refs/heads/main/Projects/Olist-ECommerce-Sales-Analysis/Tableau/Olist-ECommerce-Sales-Analysis.twbx?download=) | [Preview Tableau Dashboard](https://github.com/surajrc4/Data-Analytics-Portfolio/blob/main/Projects/Olist-ECommerce-Sales-Analysis/Images/Olist-Ecommerce-Tableau-Dashboard.png) |
+| Excel | [Download Excel Dashboard File](https://github.com/rafiya-1107/-Data-Analytics-Portfolio/raw/refs/heads/main/Projects/Olist-ECommerce-Sales-Analysis/Excel/Olist-ECommerce-Sales-Analysis.xlsx?download=) | [Preview Excel Dashboard](https://github.com/rafiya-1107/-Data-Analytics-Portfolio/blob/main/Projects/Olist-ECommerce-Sales-Analysis/Images/Olist-Ecommerce-Excel-Dashboard.png) |
+| Power BI | [Download Power BI Dashboard File](https://github.com/rafiya-1107/-Data-Analytics-Portfolio/raw/refs/heads/main/Projects/Olist-ECommerce-Sales-Analysis/PowerBI/Olist-ECommerce-Sales-Analysis.pbix?download=) | [Preview Power BI Dashboard](https://github.com/rafiya-1107/-Data-Analytics-Portfolio/blob/main/Projects/Olist-ECommerce-Sales-Analysis/Images/Olist-Ecommerce-PowerBI-Dashboard.png) |
+| Tableau | [Download Tableau Dashboard File](https://github.com/rafiya-1107/-Data-Analytics-Portfolio/raw/refs/heads/main/Projects/Olist-ECommerce-Sales-Analysis/Tableau/Olist-ECommerce-Sales-Analysis.twbx?download=) | [Preview Tableau Dashboard](https://github.com/rafiya-1107/-Data-Analytics-Portfolio/blob/main/Projects/Olist-ECommerce-Sales-Analysis/Images/Olist-Ecommerce-Tableau-Dashboard.png) |
 
 Filters: Year, Month, Quarter, Customer State.
 
 <summary>Excel Dashboard</summary>
 
-![Excel](https://github.com/surajrc4/Data-Analytics-Portfolio/blob/main/Projects/Olist-ECommerce-Sales-Analysis/Images/Olist-Ecommerce-Excel-Dashboard.png)
+![Excel](https://github.com/rafiya-1107/-Data-Analytics-Portfolio/blob/main/Projects/Olist-ECommerce-Sales-Analysis/Images/Olist-Ecommerce-Excel-Dashboard.png)
 </details>
 
 <summary>Tableau Dashboard</summary>
 
-![Tableau](https://github.com/surajrc4/Data-Analytics-Portfolio/blob/main/Projects/Olist-ECommerce-Sales-Analysis/Images/Olist-Ecommerce-Tableau-Dashboard.png)
+![Tableau](https://github.com/rafiya-1107/-Data-Analytics-Portfolio/blob/main/Projects/Olist-ECommerce-Sales-Analysis/Images/Olist-Ecommerce-Tableau-Dashboard.png)
 </details>
 
 ## 🙏 Credit
