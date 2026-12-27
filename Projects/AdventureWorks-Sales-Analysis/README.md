@@ -4,7 +4,7 @@ Analysis of Adventure Works internet sales: revenue, profit, products, customers
 
 <summary>Power BI Dashboard</summary>
 
-![Power BI Dashboard](https://github.com/rafiya-1107/Data-Analytics-Portfolio/blob/main/Projects/AdventureWorks-Sales-Analysis/Images/AdventureWorks-PowerBI-Dashboard.png)
+![Power BI Dashboard](https://github.com/rafiya-1107/-Data-Analytics-Portfolio/blob/main/Projects/AdventureWorks-Sales-Analysis/Images/AdventureWorks-PowerBI-Dashboard.png)
 
 ## 🎯 Business questions
 
