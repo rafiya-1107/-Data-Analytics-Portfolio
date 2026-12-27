@@ -2,7 +2,7 @@
 
 **File:** `Olist-ECommerce-Sales-Analysis.xlsx` (~184 MB, tracked with Git LFS)
 
-![Excel Dashboard](https://github.com/surajrc4/Data-Analytics-Portfolio/blob/main/Projects/Olist-ECommerce-Sales-Analysis/Excel/Olist-Ecommerce-Excel-Dashboard.png)
+![Excel Dashboard](https://github.com/rafiya-1107/-Data-Analytics-Portfolio/blob/main/Projects/Olist-ECommerce-Sales-Analysis/Excel/Olist-Ecommerce-Excel-Dashboard.png)
 
 ## What's inside
 
