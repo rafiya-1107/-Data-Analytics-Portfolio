@@ -80,7 +80,7 @@ Interactive filters: Year, Month, Quarter, Product Category, Region.
 
 <summary>Tableau Dashboard</summary>
 
-![Tableau](https://github.com/surajrc4/Data-Analytics-Portfolio/blob/main/Projects/AdventureWorks-Sales-Analysis/Images/AdventureWorks-Tableau-Dashboard.png)
+![Tableau](https://github.com/rafiya-1107/-Data-Analytics-Portfolio/blob/main/Projects/AdventureWorks-Sales-Analysis/Images/AdventureWorks-Tableau-Dashboard.png)
 </details>
 
 ## 🛠️ Tools
