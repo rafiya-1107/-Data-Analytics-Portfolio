@@ -2,7 +2,7 @@
 
 **File:** `adventure_works_dashboard.xlsx` (~37 MB, tracked with Git LFS)
 
-![Excel dashboard](https://github.com/surajrc4/Data-Analytics-Portfolio/blob/main/Projects/AdventureWorks-Sales-Analysis/Excel/AdventureWorks-Excel-Dashboard.png)
+![Excel dashboard](https://github.com/rafiya-1107/-Data-Analytics-Portfolio/blob/main/Projects/AdventureWorks-Sales-Analysis/Excel/AdventureWorks-Excel-Dashboard.png)
 
 ## What's inside
 
